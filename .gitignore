@@ -42,4 +42,3 @@ next-env.d.ts
 # Agentuity
 .agentuity/
 .env.local
-agentuity.json
