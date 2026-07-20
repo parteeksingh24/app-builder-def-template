@@ -181,7 +181,7 @@ export default function Home() {
 								text: (
 									<>
 										<code className="text-white">@agentuity/aigateway</code> uses your
-										project's AGENTUITY_SDK_KEY and sends requests through the Agentuity
+										project&apos;s AGENTUITY_SDK_KEY and sends requests through the Agentuity
 										AI Gateway.
 									</>
 								),
